@@ -1,0 +1,37 @@
+name: Bad model recommendation
+description: Report a model that LLMFit recommended incorrectly.
+title: "[Recommendation]: "
+labels: ["recommendation", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Recommendation quality is the heart of LLMFit. Reports like this help tune the estimator and model filters.
+  - type: textarea
+    id: command
+    attributes:
+      label: Command and output
+      description: Paste the `llmfit find` or `llmfit show` command and output.
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    id: hardware
+    attributes:
+      label: Hardware summary
+      description: Paste `llmfit check` output.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What was wrong with the recommendation?
+      description: Was it too large, too slow, not a chat model, gated, mislabeled, or something else?
+    validations:
+      required: true
+  - type: textarea
+    id: better
+    attributes:
+      label: Better recommendation, if known
+      description: If you know a model that worked better on this machine, share it here.

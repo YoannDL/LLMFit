@@ -1,0 +1,47 @@
+name: Feature request
+description: Suggest a new command, workflow, model source, backend, or UX improvement.
+title: "[Feature]: "
+labels: ["enhancement", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping shape LLMFit. Strong feature requests explain the user problem first, then the proposed solution.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What user pain should this solve?
+      placeholder: "Example: I do not know whether to choose Q4_K_M or Q5_K_M on a 16 GB CPU-only laptop."
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Describe the command, output, workflow, or behavior you imagine.
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Model recommendations
+        - Hardware detection
+        - Hugging Face search/download
+        - llama.cpp runtime
+        - Benchmarking
+        - CLI UX
+        - Documentation
+        - Other
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: If you have tried another tool or workaround, share what was missing.
+  - type: textarea
+    id: notes
+    attributes:
+      label: Extra context
+      description: Screenshots, command output, links, or examples are welcome.

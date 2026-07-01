@@ -1,0 +1,20 @@
+.pytest_cache/
+.ruff_cache/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+
+# Local model/data directories
+.llmfit/
+models/
+*.gguf
+
+# Local logs and editor noise
+.codex-log/
+.idea/
+.vscode/
+*.log

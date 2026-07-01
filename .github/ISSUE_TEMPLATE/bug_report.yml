@@ -1,0 +1,48 @@
+name: Bug report
+description: Report a crash, incorrect recommendation, or broken command.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve LLMFit. Please include enough detail for someone else to reproduce the issue.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Describe the bug and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: command
+    attributes:
+      label: Command and output
+      description: Paste the command you ran and the relevant output.
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    id: hardware
+    attributes:
+      label: Hardware summary
+      description: Paste `llmfit check` output if possible.
+      render: text
+  - type: input
+    id: version
+    attributes:
+      label: LLMFit version or commit
+      placeholder: "0.1.0 or commit hash"
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system
+      options:
+        - Windows
+        - Linux
+        - macOS
+        - Other
+  - type: textarea
+    id: notes
+    attributes:
+      label: Extra context

@@ -1,0 +1,25 @@
+name: Documentation improvement
+description: Report confusing, missing, or outdated documentation.
+title: "[Docs]: "
+labels: ["documentation", "needs-triage"]
+body:
+  - type: textarea
+    id: location
+    attributes:
+      label: Page or section
+      description: Link the page or name the file/section that needs work.
+      placeholder: "README.md > Quickstart"
+    validations:
+      required: true
+  - type: textarea
+    id: issue
+    attributes:
+      label: What should change?
+      description: Explain what was confusing, missing, outdated, or hard to follow.
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Suggested wording or example
+      description: Optional, but very helpful.
