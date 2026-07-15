@@ -18,3 +18,18 @@ models/
 .idea/
 .vscode/
 *.log
+
+# Local development notes and agent-only docs
+AGENTS.md
+CONTRIBUTING.md
+IMPLEMENTATION_PLAN.md
+TODO.md
+.github/PULL_REQUEST_TEMPLATE.md
+docs/design/
+docs/file-architecture.md
+docs/launch-checklist.md
+docs/plans/
+docs/project-positioning.md
+docs/style-guidelines.md
+docs/superpowers/
+docs/tech-stack.md

@@ -261,19 +261,9 @@ Run this any time setup feels unclear:
 llmfit doctor
 ```
 
-## Contributor Bootstrap
+## Command Reference
 
-From a local checkout:
-
-```powershell
-.\scripts\dev.ps1
-```
-
-```bash
-./scripts/dev.sh
-```
-
-Both scripts install the package in editable development mode and print the next command to run.
+See [docs/commands.md](docs/commands.md) for command options and examples.
 
 ## What Makes This Different
 
@@ -297,47 +287,6 @@ The goal is not to hide details. The goal is to show the right detail at the rig
 - Ollama model matching is currently heuristic-based and supports common families first.
 - GPU detection is best-effort and platform-dependent.
 - Benchmarking is currently for Hugging Face GGUF + `llama.cpp` models.
-
-## Roadmap
-
-- Better GGUF metadata extraction.
-- More real-machine hardware probe fixtures.
-- Optional live Hugging Face integration tests.
-- Optional real `llama.cpp` integration tests.
-- Safer estimator tuning from community feedback.
-- Better Ollama model matching and setup guidance.
-- Assisted `llama.cpp` installation.
-- Desktop UI after the CLI is solid.
-- Explicit-consent benchmark sharing.
-
-## Contributing
-
-LLMFit is built for contributors who care about making local AI more practical.
-
-Good first areas:
-
-- add hardware probe fixtures from your machine
-- improve model filtering heuristics
-- improve fit estimation
-- improve CLI wording and docs
-- add troubleshooting examples
-- test `llama.cpp` behavior on different platforms
-
-Start here:
-
-- [Contributing guide](CONTRIBUTING.md)
-- [CLI commands](docs/commands.md)
-- [File architecture](docs/file-architecture.md)
-- [Project positioning](docs/project-positioning.md)
-- [Launch checklist](docs/launch-checklist.md)
-- [Implementation plan](IMPLEMENTATION_PLAN.md)
-- [TODO](TODO.md)
-
-Suggested GitHub topics:
-
-```text
-llm local-llm gguf llama-cpp huggingface model-recommendation ai-tools cli python
-```
 
 ## License
 
