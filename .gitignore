@@ -9,8 +9,8 @@ build/
 dist/
 
 # Local model/data directories
-.llmfit/
-models/
+/.llmfit/
+/models/
 *.gguf
 
 # Local logs and editor noise
