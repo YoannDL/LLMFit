@@ -18,11 +18,10 @@
 - [ ] **Step 1: Write failing tests**
 
 ```python
-def test_doctor_reports_python_paths_and_runtime_status(monkeypatch, tmp_path) -> None:
-    ...
+def test_doctor_reports_python_paths_and_runtime_status(monkeypatch, tmp_path) -> None: ...
 
-def test_help_shows_core_commands() -> None:
-    ...
+
+def test_help_shows_core_commands() -> None: ...
 ```
 
 - [ ] **Step 2: Run tests to verify failure**

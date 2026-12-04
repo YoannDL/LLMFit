@@ -56,7 +56,10 @@ def test_search_gguf_files_uses_model_info_file_sizes() -> None:
 def test_search_gguf_files_does_not_let_first_repo_variants_starve_later_repos() -> None:
     class VariantHeavyApi:
         def list_models(self, **kwargs):
-            return [_ModelInfo("org/alpha", downloads=10_000), _ModelInfo("org/beta", downloads=9_000)]
+            return [
+                _ModelInfo("org/alpha", downloads=10_000),
+                _ModelInfo("org/beta", downloads=9_000),
+            ]
 
         def model_info(self, repo_id: str, **kwargs):
             if repo_id == "org/alpha":
