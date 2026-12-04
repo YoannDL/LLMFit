@@ -1,7 +1,5 @@
 # Simpler User Run Path Implementation Plan
 
-> **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
-
 **Goal:** Make LLMFit easier for users to install, diagnose, and run by adding runtime checks, clearer guidance, and bootstrap scripts.
 
 **Architecture:** Add a thin `doctor` CLI command that composes existing hardware, path, and backend detection. Keep runtime setup text in a small reusable CLI helper so `run`, `bench`, and `doctor` stay consistent. Update public docs and local bootstrap scripts without adding hidden downloads or cloud fallback.

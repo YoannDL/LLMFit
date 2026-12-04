@@ -330,8 +330,8 @@ Start here:
 - [File architecture](docs/file-architecture.md)
 - [Project positioning](docs/project-positioning.md)
 - [Launch checklist](docs/launch-checklist.md)
-- [Implementation plan](IMPLEMENTATION_PLAN.md)
-- [TODO](TODO.md)
+- [Implementation plan](docs/IMPLEMENTATION_PLAN.md)
+- [TODO](docs/TODO.md)
 
 Suggested GitHub topics:
 
