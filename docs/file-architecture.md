@@ -7,24 +7,23 @@ This document describes the intended project layout.
 ```text
 .
   README.md
-  AGENTS.md
+  CHANGELOG.md
   CONTRIBUTING.md
-  IMPLEMENTATION_PLAN.md
   LICENSE
-  TODO.md
   pyproject.toml
-  .codex/
-    config.toml
   .github/
     workflows/
       ci.yml
   docs/
+    IMPLEMENTATION_PLAN.md
+    TODO.md
     commands.md
     file-architecture.md
     style-guidelines.md
     tech-stack.md
     plans/
       2026-06-30-llmfit-mvp-implementation.md
+      2026-07-01-simpler-user-run-path.md
     design/
       2026-06-30-llmfit-cli-design.md
   src/

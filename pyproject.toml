@@ -10,7 +10,7 @@ readme = "README.md"
 requires-python = ">=3.11"
 license = "MIT"
 authors = [
-  { name = "LLMFit contributors" },
+  { name = "Yoann Lutchmeenaraidoo" },
 ]
 keywords = [
   "ai-tools",
@@ -42,6 +42,12 @@ dependencies = [
   "rich>=13.0",
   "typer>=0.12",
 ]
+
+[project.urls]
+Homepage = "https://github.com/YoannDL/LLMFit"
+Repository = "https://github.com/YoannDL/LLMFit"
+Issues = "https://github.com/YoannDL/LLMFit/issues"
+Changelog = "https://github.com/YoannDL/LLMFit/blob/main/CHANGELOG.md"
 
 [project.optional-dependencies]
 dev = [

@@ -2,6 +2,7 @@
 
 Find the best local LLM your PC can actually run.
 
+[![CI](https://github.com/YoannDL/LLMFit/actions/workflows/ci.yml/badge.svg)](https://github.com/YoannDL/LLMFit/actions/workflows/ci.yml)
 [![Python](https://img.shields.io/badge/python-3.11%2B-blue)](https://www.python.org/)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Ollama](https://img.shields.io/badge/default-Ollama-black)](https://ollama.com/)
@@ -10,6 +11,10 @@ Find the best local LLM your PC can actually run.
 LLMFit scans your machine, recommends local models that should fit, downloads with beginner-friendly Ollama when possible, and keeps Hugging Face GGUF + `llama.cpp` available for advanced control.
 
 Stop guessing which 4 GB, 8 GB, 20 GB, or 40 GB model file to download.
+
+![llmfit check and llmfit find on a CPU-only Windows laptop](docs/demo.svg)
+
+<sub>Recorded from a real run with [`scripts/record_demo.py`](scripts/record_demo.py) on a 32 GB CPU-only laptop. Results depend on your hardware and on what Hugging Face returns at the time.</sub>
 
 ```bash
 llmfit start
@@ -261,6 +266,31 @@ Run this any time setup feels unclear:
 llmfit doctor
 ```
 
+## Development and tests
+
+```bash
+git clone https://github.com/YoannDL/LLMFit.git
+cd LLMFit
+python -m venv .venv
+source .venv/bin/activate          # Windows: .venv\Scripts\activate
+python -m pip install -e ".[dev]"
+
+python -m pytest                   # unit tests, no network or GPU needed
+python -m ruff check .
+python -m ruff format --check .
+llmfit --help
+```
+
+CI runs the same checks on Linux, macOS and Windows with Python 3.11-3.13, and
+also builds the wheel, installs it in a clean virtual environment and runs
+`llmfit --help`.
+
+To refresh the terminal demo above from a real run on your machine:
+
+```bash
+python scripts/record_demo.py
+```
+
 ## Contributor Bootstrap
 
 From a local checkout:
@@ -330,15 +360,10 @@ Start here:
 - [File architecture](docs/file-architecture.md)
 - [Project positioning](docs/project-positioning.md)
 - [Launch checklist](docs/launch-checklist.md)
-- [Implementation plan](IMPLEMENTATION_PLAN.md)
-- [TODO](TODO.md)
-
-Suggested GitHub topics:
-
-```text
-llm local-llm gguf llama-cpp huggingface model-recommendation ai-tools cli python
-```
+- [Implementation plan](docs/IMPLEMENTATION_PLAN.md)
+- [TODO](docs/TODO.md)
+- [Changelog](CHANGELOG.md)
 
 ## License
 
-MIT
+[MIT](LICENSE) © Yoann Lutchmeenaraidoo

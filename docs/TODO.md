@@ -10,8 +10,6 @@ This is the living task list for LLMFit. Move completed work into release notes 
 - [x] Draft file architecture document.
 - [x] Draft command behavior document.
 - [x] Draft style guidelines.
-- [x] Add `AGENTS.md`.
-- [x] Add project `.codex/config.toml`.
 - [x] Add implementation plan.
 - [x] Decide license: MIT.
 - [x] Decide package name for PyPI: `llmfit`.

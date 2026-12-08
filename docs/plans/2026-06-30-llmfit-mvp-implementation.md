@@ -1,7 +1,5 @@
 # LLMFit MVP Implementation Plan
 
-> **For agentic workers:** Implement this plan task-by-task with test-first changes. Keep all planning and project artifacts under project-owned paths such as `docs/plans/`.
-
 **Goal:** Build a production-ready CLI MVP that can scan hardware, search Hugging Face for GGUF models, recommend compatible files, download a selected model, run it with `llama.cpp`, and benchmark it.
 
 **Architecture:** The CLI remains thin and delegates to reusable modules. Hardware detection, model metadata, estimation, registry, runtime backends, and benchmarks are separated so a later desktop app or library can reuse them.
